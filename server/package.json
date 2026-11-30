@@ -25,5 +25,10 @@
     "multer": "^1.4.5-lts.1",
     "nodemon": "^3.1.9",
     "svix": "^1.42.0"
+  },
+  "allowScripts": {
+    "@clerk/shared@3.48.1": true,
+    "@sentry/profiling-node@8.55.2": true,
+    "bcrypt@5.1.1": true
   }
 }
